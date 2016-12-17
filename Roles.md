@@ -1,5 +1,3 @@
-Welcome to the PrecomputeHashBackup wiki!
-
 # Roles
 
 * Yoni Was (yonixw) - Lead programmer
