@@ -5,4 +5,4 @@ A project that helps you backup you files (that changed) without having a strong
 
 
 ### Special thanks
-* JetBrains for an open source licenece for their Ultimiate bundle
+* JetBrains - Open Source license for JetBrains All Products Pack
